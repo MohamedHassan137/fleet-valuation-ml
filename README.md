@@ -168,14 +168,6 @@ Python 3.9+
 
 Jupyter Notebook or JupyterLab
 
-Installation & Usage
-
-git clone https://github.com/<your-username>/fleet-valuation-ml.git
-cd fleet-valuation-ml
-pip install -r requirements.txt
-jupyter notebook notebooks/fleet_asset_valuation.ipynb
-
-
 Running the notebook end-to-end reproduces all data audits, charts, model tuning results, and exported CSVs in data/processed/.
 
 License
